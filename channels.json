@@ -39,10 +39,28 @@
   {
     "id": "test-hls-5",
     "name": "Asi es mi Pueblo TV",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZMnfUjDS-9McgU6cFm-MBysmFbSbnAR9Fo4Y87atXOw&s=10",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoediANH-6msHHgFUpDxdnfGGXyqrmkfUD2JPoXhR2Fw&s=10",
     "type": "HLS",
     "url": "https://edge.enhdtv.com/asiestv/index.m3u8",
     "category": "",
     "number": 5
+  },
+  {
+    "id": "test-hls-6",
+    "name": "ATB",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Logo_de_ATB_Bolivia_desde_2026..png",
+    "type": "HLS",
+    "url": "http://186.33.57.100:8000/play/a2sm/index.m3u8",
+    "category": "",
+    "number": 6
+  },
+  {
+    "id": "test-hls-7",
+    "name": "Audiokiss",
+    "logo": "https://www.audiokiss.com/audiokiss/wp-content/uploads/sites/4/2021/02/Audio_kiss800-768x405.png",
+    "type": "HLS",
+    "url": "https://master.tucableip.com/audiokisstv/index.m3u8",
+    "category": "",
+    "number": 7
   }
 ]
