@@ -1,6 +1,6 @@
 [
   {
-    "id": "test-hls",
+    "id": "test-hls-1",
     "name": "Abya Yala TV",
     "logo": "https://abyayala.tv.bo/wp-content/uploads/2024/04/MOSCA-BLANCA-OK-308x189.png",
     "type": "HLS",
@@ -9,7 +9,7 @@
     "number": 1
   },
   {
-    "id": "test-hls-1",
+    "id": "test-hls-2",
     "name": "Alegria TV",
     "logo": "https://i.imgur.com/MIBZ2pZ.png",
     "type": "HLS",
@@ -19,20 +19,20 @@
   },
   {
     "id": "test-hls-3",
-    "name": "Canal de prueba 3",
-    "logo": "",
+    "name": "Amitel TV",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-fhSO4Qa0HOvwe2f4OwssBlTN3KP3YZZlrprh79-D3A&s=10",
     "type": "HLS",
-    "url": "https://videostream.shockmedia.com.ar/hls/abtvbariloche/abtvbariloche.m3u8",
-    "category": "Argentina",
+    "url": "https://stv2.boliviaplay.com.bo/hls/stream.m3u8",
+    "category": "General",
     "number": 3
   },
   {
     "id": "test-hls-4",
-    "name": "Canal de prueba 4",
-    "logo": "",
+    "name": "AS Contenidos",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQq5S0J2x4k0l1W1Nt81jxgCfYPO0hLq7b2mBsCotZtpw&s=10",
     "type": "HLS",
-    "url": "https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8",
-    "category": "Argentina",
+    "url": "https://master.tucableip.com/ascontenido/index.m3u8",
+    "category": "General",
     "number": 4
   }
 ]
