@@ -5,7 +5,7 @@
     "logo": "https://abyayala.tv.bo/wp-content/uploads/2024/04/MOSCA-BLANCA-OK-308x189.png",
     "type": "HLS",
     "url": "http://190.181.61.93:8000/play/a00m/index.m3u8",
-    "category": "General",
+    "category": "",
     "number": 1
   },
   {
@@ -14,8 +14,9 @@
     "logo": "https://i.imgur.com/MIBZ2pZ.png",
     "type": "HLS",
     "url": "https://lbgo.bozztv.com/ssh101/ssh101/confirmatv/playlist.m3u8",
-    "category": "General",
+    "category": "",
     "number": 2
+    "enabled": false
   },
   {
     "id": "test-hls-3",
@@ -23,7 +24,7 @@
     "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-fhSO4Qa0HOvwe2f4OwssBlTN3KP3YZZlrprh79-D3A&s=10",
     "type": "HLS",
     "url": "https://stv2.boliviaplay.com.bo/hls/stream.m3u8",
-    "category": "General",
+    "category": "",
     "number": 3
   },
   {
@@ -32,7 +33,16 @@
     "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQq5S0J2x4k0l1W1Nt81jxgCfYPO0hLq7b2mBsCotZtpw&s=10",
     "type": "HLS",
     "url": "https://master.tucableip.com/ascontenido/index.m3u8",
-    "category": "General",
+    "category": "",
     "number": 4
+  },
+  {
+    "id": "test-hls-5",
+    "name": "Asi es mi Pueblo TV",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZMnfUjDS-9McgU6cFm-MBysmFbSbnAR9Fo4Y87atXOw&s=10",
+    "type": "HLS",
+    "url": "https://edge.enhdtv.com/asiestv/index.m3u8",
+    "category": "",
+    "number": 5
   }
 ]
