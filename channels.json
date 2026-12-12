@@ -4,7 +4,7 @@
     "name": "Abya Yala TV",
     "logo": "https://abyayala.tv.bo/wp-content/uploads/2024/04/MOSCA-BLANCA-OK-308x189.png",
     "type": "HLS",
-    "url": "https://seo.tv.bo/live.php?ch=abyayala_sd&token=seotv2026",
+    "url": "http://15.204.246.24:8080/AbyaYalaTvHD/index.m3u8",
     "category": "General",
     "number": 1
   },
