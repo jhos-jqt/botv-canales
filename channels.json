@@ -1,0 +1,38 @@
+[
+  {
+    "id": "test-hls",
+    "name": "Canal de prueba HLS",
+    "logo": "",
+    "type": "HLS",
+    "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+    "category": "Pruebas",
+    "number": 1
+  },
+  {
+    "id": "test-hls-2",
+    "name": "Canal de prueba 2",
+    "logo": "",
+    "type": "HLS",
+    "url": "https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8|",
+    "category": "Pruebas",
+    "number": 2
+  },
+  {
+    "id": "test-hls-3",
+    "name": "Canal de prueba 3",
+    "logo": "",
+    "type": "HLS",
+    "url": "https://videostream.shockmedia.com.ar/hls/abtvbariloche/abtvbariloche.m3u8",
+    "category": "Argentina",
+    "number": 3
+  },
+  {
+    "id": "test-hls-4",
+    "name": "Canal de prueba 4",
+    "logo": "",
+    "type": "HLS",
+    "url": "https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8",
+    "category": "Argentina",
+    "number": 4
+  }
+]
