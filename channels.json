@@ -50,7 +50,7 @@
     "name": "ATB",
     "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7cZszs4odA7rqavOXY8up3d_RnwSseVtr534dhc8Vyg&s=10",
     "type": "HLS",
-    "url": "http://186.33.57.100:8000/play/a2sm/index.m3u8",
+    "url": "https://live.eu-north-1a.cf.dmcdn.net/sec2(7aBWB0IPvk10QxdZV-f-OC1aE8JHmCtrcYwZkZ2VexCHjuOE8Jd1m2cTorQf93qjXawuVVqNHduUkfNcc4lQWU4E3wcMv3QMyo3I0eQq_Zb-tlQ6BFmHmT3Nz17mw5sM9c4gMo797xrFy3BYzrAjoDntiHwR_Z_cz43DJE7MKrCZI2pVaiZ7ABdYDBF7NUdl)/dm/002/3/x89sfvo/d/live-h264-720.m3u8",
     "category": "",
     "number": 6
   },
@@ -84,7 +84,7 @@
   {
     "id": "test-hls-12",
     "name": "F10 TV",
-    "logo": "https://f10.tv.bo/_next/image?url=https%3A%2F%2Fcdn.f10.tv.bo%2Fmedia%2Flogo-f10-header-on-light.svg&w=3840&q=75",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a3/F10_Logo.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",
     "type": "HLS",
     "url": "https://tv2.bitstreaming.net:3235/live/f10tvbolive_720p.m3u8",
     "category": "",
