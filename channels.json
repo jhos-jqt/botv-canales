@@ -48,7 +48,7 @@
   {
     "id": "test-hls-6",
     "name": "ATB",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Logo_de_ATB_Bolivia_desde_2026..png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Logo_de_ATB_Bolivia_desde_2026.png",
     "type": "HLS",
     "url": "http://186.33.57.100:8000/play/a2sm/index.m3u8",
     "category": "",
