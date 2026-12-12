@@ -74,10 +74,10 @@
   },
   {
     "id": "test-hls-9",
-    "name": "Bolivia TV",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/8/8a/BTV_logo_2026.png",
+    "name": "Bolivia TV 7.1",
+    "logo": "https://www.boliviatv.bo/principal/images/logos/NuevoLogo.png",
     "type": "HLS",
-    "url": "http://190.181.61.93:8000/play/a001/index.m3u8",
+    "url": "https://live2.eu-north-1b.cf.dmcdn.net/sec2(_uMYWom53gjzHcsCXVYNl-ZT46p3UnmfO2oWHO0Vk7iLVdmXsahVTEbfUg-qGRiojuqtCIaOszzBuLjyJPTKjveBWH5XuwSEyjOczFAixeqGg1NhPDLJUTNEo_NsHglYav3_OCLtL5YST5XsxnV-Ybo6FAL84OZBWBcX4W5sa6VW4RIOkJFeK8ohxnIHzx82Ox4j-_sPzhIHNfTX8Y-HSw)/cloud/007/3/x9nzqpo/d/live-h264-480.m3u8",
     "category": "",
     "number": 8
   },
