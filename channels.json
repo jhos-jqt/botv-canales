@@ -9,6 +9,15 @@
     "category": "",
     "number": 1
   },
+   {
+    "id": "test-hls-2",
+    "name": "Ayni TV",
+    "logo": "https://aynitvbolivia.com/wp-content/uploads/2026/09/cropped-Logo-1-AYNI-TV-scaled-1-2048x780.png",
+    "type": "HLS",
+    "url": "https://edge.enhdtv.com/aynitv/index.m3u8",
+    "category": "",
+    "number": 2
+  },
   {
     "id": "test-hls-12",
     "name": "F10 TV",
