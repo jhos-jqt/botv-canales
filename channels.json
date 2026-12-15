@@ -9,14 +9,23 @@
     "category": "",
     "number": 1
   },
-   {
-    "id": "test-hls-2",
-    "name": "Ayni TV",
-    "logo": "https://aynitvbolivia.com/wp-content/uploads/2026/09/cropped-Logo-1-AYNI-TV-scaled-1-2048x780.png",
-    "type": "HLS",
-    "url": "https://edge.enhdtv.com/aynitv/index.m3u8",
-    "category": "",
-    "number": 2
+  {
+  "id": "test-hls-2",
+  "name": "Ayni TV",
+  "logo": "https://aynitvbolivia.com/wp-content/uploads/2026/09/cropped-Logo-1-AYNI-TV-scaled-1-2048x780.png",
+  "type": "HLS",
+  "url": "https://edge.enhdtv.com/aynitv/index.m3u8",
+  "category": "",
+  "number": 2
+  },
+ {
+  "id": "test-hls-3",
+  "name": "Bolivia TV",
+  "logo": "https://www.boliviatv.bo/principal/images/logos/NuevoLogo.png",
+  "type": "HLS",
+  "url": "https://cdndirector.dailymotion.com/cdn/live/video/x9nzqpo.m3u8?sec=njv3Kjz9_KQYqTBdTZiMvetY7QMYKKVj9sG8hQ-6sB0GxvEXlIMzaAoH-I4isG-2yBZEYOahqXwwt7uxKiszzTjaEjyfRwYjlo2DUsBnPr0",
+  "category": "",
+  "number": 3
   },
   {
     "id": "test-hls-12",
