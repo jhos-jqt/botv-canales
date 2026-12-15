@@ -1,4 +1,14 @@
 [
+  
+  {
+    "id": "test-hls-1",
+    "name": "AudioKiss TV",
+    "logo": "https://i.imgur.com/OEsT0KN.png",
+    "type": "HLS",
+    "url": "https://www.audiokiss.com/audiokiss/wp-content/uploads/sites/4/2021/02/audio_kiss_logo.png",
+    "category": "",
+    "number": 1
+  },
   {
     "id": "test-hls-12",
     "name": "F10 TV",
