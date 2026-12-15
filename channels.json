@@ -1,96 +1,5 @@
 [
   {
-    "id": "test-hls-1",
-    "name": "Abya Yala TV",
-    "logo": "https://abyayala.tv.bo/wp-content/uploads/2024/04/MOSCA-BLANCA-OK-308x189.png",
-    "type": "HLS",
-    "url": "http://190.181.61.93:8000/play/a00m/index.m3u8",
-    "category": "",
-    "number": 1
-  },
-  {
-    "id": "test-hls-2",
-    "name": "Alegria TV",
-    "logo": "https://i.imgur.com/MIBZ2pZ.png",
-    "type": "HLS",
-    "url": "https://lbgo.bozztv.com/ssh101/ssh101/confirmatv/playlist.m3u8",
-    "category": "",
-    "number": 2
-    "enabled": false
-  },
-  {
-    "id": "test-hls-3",
-    "name": "Amitel TV",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-fhSO4Qa0HOvwe2f4OwssBlTN3KP3YZZlrprh79-D3A&s=10",
-    "type": "HLS",
-    "url": "https://stv2.boliviaplay.com.bo/hls/stream.m3u8",
-    "category": "",
-    "number": 3
-  },
-  {
-    "id": "test-hls-4",
-    "name": "AS Contenidos",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQq5S0J2x4k0l1W1Nt81jxgCfYPO0hLq7b2mBsCotZtpw&s=10",
-    "type": "HLS",
-    "url": "https://master.tucableip.com/ascontenido/index.m3u8",
-    "category": "",
-    "number": 4
-  },
-  {
-    "id": "test-hls-5",
-    "name": "Asi es mi Pueblo TV",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoediANH-6msHHgFUpDxdnfGGXyqrmkfUD2JPoXhR2Fw&s=10",
-    "type": "HLS",
-    "url": "https://edge.enhdtv.com/asiestv/index.m3u8",
-    "category": "",
-    "number": 5
-  },
-  {
-    "id": "test-hls-6",
-    "name": "ATB",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7cZszs4odA7rqavOXY8up3d_RnwSseVtr534dhc8Vyg&s=10",
-    "type": "HLS",
-    "url": "http://186.33.57.100:8000/play/a2sm/index.m3u8",
-    "category": "",
-    "number": 6
-  },
-  {
-    "id": "test-hls-7",
-    "name": "Audiokiss",
-    "logo": "https://www.audiokiss.com/audiokiss/wp-content/uploads/sites/4/2021/02/Audio_kiss800-768x405.png",
-    "type": "HLS",
-    "url": "https://master.tucableip.com/audiokisstv/index.m3u8",
-    "category": "",
-    "number": 7
-  },
-  {
-    "id": "test-hls-8",
-    "name": "Ayni TV",
-    "logo": "https://i.ibb.co/SPCkBR8/ayni-tv-bo.png",
-    "type": "HLS",
-    "url": "https://edge.enhdtv.com/aynitv/index.m3u8",
-    "category": "",
-    "number": 8
-  },
-  {
-    "id": "test-hls-9",
-    "name": "Bolivia TV",
-    "logo": "https://www.boliviatv.bo/principal/images/logos/NuevoLogo.png",
-    "type": "HLS",
-    "url": "http://186.33.57.100:8000/play/a2sm/index.m3u8",
-    "category": "",
-    "number": 9
-  },
-  {
-    "id": "test-hls-10",
-    "name": "Bolivision",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/7/75/Bolivisi%C3%B3n2025.png",
-    "type": "HLS",
-    "url": "http://190.181.61.93:8000/play/a00j/index.m3u8",
-    "category": "",
-    "number": 10
-  },
-  {
     "id": "test-hls-12",
     "name": "F10 TV",
     "logo": "https://i.imgur.com/OEsT0KN.png",
@@ -98,5 +7,14 @@
     "url": "https://tv2.bitstreaming.net:3235/live/f10tvbolive_720p.m3u8",
     "category": "",
     "number": 12
+  },
+  {
+    "id" : "test-hls-15"
+    "name": "Unitel TV LP",
+    "logo": "https://integraciones.unitel.bo/v25/resources/unitel/images/png/logo-unitel-2026.png",
+    "type": "HLS",
+    "url": "https://mdstrm.com/live-stream-playlist/6928b14aaa768aad947bf65d.m3u8?_=1797336520304&dnt=true&dual_render=1&player=69132f19f5398246a0193ebe&uid=P1MnlKMSUQR9RTIS8V771BLXsVeGFXxC&sid=95PVGKTbLwuAhIniLnc8u7Bv35CrVL6a&pid=y27L0lryhiv2HLY594NMEMWu9IOaUjN3&an=lightning-player&at=web-app&av=v1.0.130&sc=0&ref=mdstrm.com&res=1600x900&ext_pb=0&CMCD=cid%3D%226928b14aaa768aad947bf65d%22%2Cmtp%3D500%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22y27L0lryhiv2HLY594NMEMWu9IOaUjN3%22%2Csu",
+    "category": "",
+    "number": 15
   }
 ]
