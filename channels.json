@@ -3,9 +3,9 @@
   {
     "id": "test-hls-1",
     "name": "AudioKiss TV",
-    "logo": "https://i.imgur.com/OEsT0KN.png",
+    "logo": "https://www.audiokiss.com/audiokiss/wp-content/uploads/sites/4/2021/02/audio_kiss_logo.png",
     "type": "HLS",
-    "url": "https://www.audiokiss.com/audiokiss/wp-content/uploads/sites/4/2021/02/audio_kiss_logo.png",
+    "url": "https://master.tucableip.com/audiokisstv/index.m3u8",
     "category": "",
     "number": 1
   },
