@@ -1,14 +1,4 @@
 [
-  
-  {
-    "id": "test-hls-1",
-    "name": "AudioKiss TV",
-    "logo": "https://www.audiokiss.com/audiokiss/wp-content/uploads/sites/4/2021/02/Audio_kiss800-768x405.png",
-    "type": "HLS",
-    "url": "https://master.tucableip.com/audiokisstv/index.fmp4.m3u8",
-    "category": "",
-    "number": 1
-  },
   {
   "id": "test-hls-2",
   "name": "Ayni TV",
@@ -107,6 +97,15 @@
     "url": "https://tv2.bitstreaming.net:3235/live/f10tvbolive_720p.m3u8",
     "category": "",
     "number": 12
+  },
+  {
+    "id": "test-hls-13",
+    "name": "Gigavision",
+    "logo": "https://i.imgur.com/fE3BkcT.png",
+    "type": "HLS",
+    "url": "https://tv2.bitstreaming.net:3576/multi_live/play.m3u8",
+    "category": "",
+    "number": 13
   },
   {
     "id" : "test-hls-15"
