@@ -91,6 +91,15 @@
   "number": 10
   },
   {
+  "id": "test-hls-11",
+  "name": "DT Play",
+  "logo": "https://www.deportetotal.com.bo/wp-content/plugins/dt-play/assets/img/dt-play-blanco.png",
+  "type": "HLS",
+  "url": "https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8",
+  "category": "",
+  "number": 11
+  },
+  {
     "id": "test-hls-12",
     "name": "F10 TV",
     "logo": "https://i.imgur.com/OEsT0KN.png",
