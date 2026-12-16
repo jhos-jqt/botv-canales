@@ -46,6 +46,16 @@
   "number": 5
   },
   {
+  "id": "test-hls-6",
+  "name": "CEACOM Tv",
+  "logo": "https://www.ceacomtv.com/images/ceacom/logos/Logo%20CEACOM%2002%20icon.png",
+  "type": "HLS",
+  "url": "https://eu1.servers10.com:8081/ceacom/index.m3u8",
+  "category": "",
+  "number": 6
+  },
+
+  {
     "id": "test-hls-12",
     "name": "F10 TV",
     "logo": "https://i.imgur.com/OEsT0KN.png",
