@@ -37,6 +37,15 @@
   "number": 4
   },
   {
+  "id": "test-hls-5",
+  "name": "Cadena A",
+  "logo": "https://www.cadenaa.tv/wp-content/uploads/2022/03/logoaweb-1024x278.png",
+  "type": "HLS",
+  "url": "https://5e50264bd6766.streamlock.net/cadenaa/videocadenaa/playlist.m3u8",
+  "category": "",
+  "number": 5
+  },
+  {
     "id": "test-hls-12",
     "name": "F10 TV",
     "logo": "https://i.imgur.com/OEsT0KN.png",
