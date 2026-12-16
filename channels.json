@@ -72,6 +72,14 @@
   "category": "",
   "number": 8
   },
+  "id": "test-hls-9",
+  "name": "CTv",
+  "logo": "https://ctvbolivia.com/wp-content/uploads/2026/06/Red-Nacional-1280x507.png",
+  "type": "HLS",
+  "url": "https://streaming.ctvbolivia.com/app/ctv/ts:master.m3u8",
+  "category": "",
+  "number": 9
+  },
   {
     "id": "test-hls-12",
     "name": "F10 TV",
