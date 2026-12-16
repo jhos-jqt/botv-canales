@@ -54,7 +54,15 @@
   "category": "",
   "number": 6
   },
-
+  {
+  "id": "test-hls-7",
+  "name": "Cinerama Tv",
+  "logo": "https://cineramatvbo.com/assets/img/logo/cineramatvbo.webp",
+  "type": "HLS",
+  "url": "https://tv.cineramatvbo.com/hls/stream.m3u8",
+  "category": "",
+  "number": 7
+  },
   {
     "id": "test-hls-12",
     "name": "F10 TV",
