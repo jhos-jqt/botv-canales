@@ -108,6 +108,15 @@
     "number": 13
   },
   {
+    "id": "test-hls-14",
+    "name": "La Exitosa Riberalta",
+    "logo": "https://laexitosariberalta.com/wp-content/uploads/2024/10/logoexitosa.png",
+    "type": "HLS",
+    "url": "https://ares.disfrutaenlared.com:1936/exitosa/exitosa/playlist.m3u8",
+    "category": "",
+    "number": 14
+  },
+  {
     "id" : "test-hls-15"
     "name": "Unitel TV LP",
     "logo": "https://integraciones.unitel.bo/v25/resources/unitel/images/png/logo-unitel-2026.png",
