@@ -29,128 +29,137 @@
   },
   {
     "id": "test-hls-4",
+    "name": "Asi es Tv",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR50jV2NH44YJfeKVc5OVGyH_PZbBBlEVWwkIs75aZSot0BKf28SYG99gcF&s=10",
+    "type": "HLS",
+    "url": "https://edge.enhdtv.com/asiestv/index.m3u8",
+    "category": "La Paz",
+    "number": 4
+  },
+  {
+    "id": "test-hls-5",
     "name": "Ayni TV",
     "logo": "https://i.ibb.co/SPCkBR8/ayni-tv-bo.png",
     "type": "HLS",
     "url": "https://edge.enhdtv.com/aynitv/index.m3u8",
     "category": "La Paz",
-    "number": 4
+    "number": 5
   },
   {
-  "id": "test-hls-5",
+  "id": "test-hls-6",
   "name": "Bolivia TV",
   "logo": "https://www.boliviatv.bo/principal/images/logos/NuevoLogo.png",
   "type": "HLS",
   "url": "https://cdndirector.dailymotion.com/cdn/live/video/x9nzqpo.m3u8?sec=njv3Kjz9_KQYqTBdTZiMvetY7QMYKKVj9sG8hQ-6sB0GxvEXlIMzaAoH-I4isG-2yBZEYOahqXwwt7uxKiszzTjaEjyfRwYjlo2DUsBnPr0",
   "category": "La Paz",
-  "number": 5
+  "number": 6
   },
   {
-  "id": "test-hls-6",
+  "id": "test-hls-7",
   "name": "Bolivision TV",
   "logo": "https://upload.wikimedia.org/wikipedia/commons/7/75/Bolivisi%C3%B3n2025.png",
   "type": "HLS",
   "url": "https://d135ohnuotzzyo.cloudfront.net/_token/v1.1797419056.fbtRiR1eO8x7DgBqcMimzwUSOQ4SpVTCFaOkSgopAxg/index.m3u8",
   "category": "La Paz",
-  "number": 6
+  "number": 7
   },
   {
-  "id": "test-hls-7",
+  "id": "test-hls-8",
   "name": "Cadena A",
   "logo": "https://www.cadenaa.tv/wp-content/uploads/2022/03/logoaweb-1024x278.png",
   "type": "HLS",
   "url": "https://5e50264bd6766.streamlock.net/cadenaa/videocadenaa/playlist.m3u8",
   "category": "La Paz",
-  "number": 7
+  "number": 8
   },
   {
-  "id": "test-hls-8",
+  "id": "test-hls-9",
   "name": "CEACOM Tv",
   "logo": "https://www.ceacomtv.com/images/ceacom/logos/Logo%20CEACOM%2002%20icon.png",
   "type": "HLS",
   "url": "https://eu1.servers10.com:8081/ceacom/index.m3u8",
   "category": "Oruro",
-  "number": 8
+  "number": 9
   },
   {
-  "id": "test-hls-9",
+  "id": "test-hls-10",
   "name": "Cinerama Tv",
   "logo": "https://cineramatvbo.com/assets/img/logo/cineramatvbo.webp",
   "type": "HLS",
   "url": "https://tv.cineramatvbo.com/hls/stream.m3u8",
   "category": "La Paz",
-  "number": 9
+  "number": 10
   },
   {
-  "id": "test-hls-10",
+  "id": "test-hls-11",
   "name": "Conectatel Tv",
   "logo": "https://i.imgur.com/eLf026p.jpeg",
   "type": "HLS",
   "url": "https://edge.enhdtv.com/conectatel/index.m3u8",
   "category": "La Paz",
-  "number": 10
+  "number": 11
   },
   {
-  "id": "test-hls-11",
+  "id": "test-hls-12",
   "name": "CTv",
   "logo": "https://ctvbolivia.com/wp-content/uploads/2026/06/Red-Nacional-1280x507.png",
   "type": "HLS",
   "url": "https://streaming.ctvbolivia.com/app/ctv/ts:master.m3u8",
   "category": "La Paz",
-  "number": 11
+  "number": 12
   },
   {
-  "id": "test-hls-12",
+  "id": "test-hls-13",
   "name": "Delta Tv",
   "logo": "https://deltaboliviainstitucion.org/wp-content/uploads/2021/12/cropped-LOGO-DELTA-500-1.png",
   "type": "HLS",
   "url": "https://st.deltaboliviainstitucion.org:3778/hybrid/play.m3u8",
   "category": "La Paz",
-  "number": 12
+  "number": 13
   },
   {
-  "id": "test-hls-13",
+  "id": "test-hls-14",
   "name": "DT Play",
   "logo": "https://www.deportetotal.com.bo/wp-content/plugins/dt-play/assets/img/dt-play-blanco.png",
   "type": "HLS",
   "url": "https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8",
   "category": "La Paz",
-  "number": 13
+  "number": 14
   },
   {
-    "id": "test-hls-14",
+    "id": "test-hls-15",
     "name": "F10 TV",
     "logo": "https://i.imgur.com/OEsT0KN.png",
     "type": "HLS",
     "url": "https://tv2.bitstreaming.net:3235/live/f10tvbolive_720p.m3u8",
     "category": "La Paz",
-    "number": 14
+    "number": 15
   },
   {
-    "id": "test-hls-15",
+    "id": "test-hls-16",
     "name": "Gigavision",
     "logo": "https://i.imgur.com/fE3BkcT.png",
     "type": "HLS",
     "url": "https://tv2.bitstreaming.net:3576/multi_live/play.m3u8",
     "category": "Santa Cruz",
-    "number": 15
+    "number": 16
   },
   {
-    "id": "test-hls-16",
+    "id": "test-hls-17",
     "name": "La Exitosa Riberalta",
     "logo": "https://laexitosariberalta.com/wp-content/uploads/2024/10/logoexitosa.png",
     "type": "HLS",
     "url": "https://ares.disfrutaenlared.com:1936/exitosa/exitosa/playlist.m3u8",
     "category": "Beni",
-    "number": 16
+    "number": 17
   },
   {
-    "id" : "test-hls-17"
+    "id" : "test-hls-18"
     "name": "Unitel TV LP",
     "logo": "https://integraciones.unitel.bo/v25/resources/unitel/images/png/logo-unitel-2026.png",
     "type": "HLS",
     "url": "https://mdstrm.com/live-stream-playlist/6928b14aaa768aad947bf65d.m3u8?_=1797336520304&dnt=true&dual_render=1&player=69132f19f5398246a0193ebe&uid=P1MnlKMSUQR9RTIS8V771BLXsVeGFXxC&sid=95PVGKTbLwuAhIniLnc8u7Bv35CrVL6a&pid=y27L0lryhiv2HLY594NMEMWu9IOaUjN3&an=lightning-player&at=web-app&av=v1.0.130&sc=0&ref=mdstrm.com&res=1600x900&ext_pb=0&CMCD=cid%3D%226928b14aaa768aad947bf65d%22%2Cmtp%3D500%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22y27L0lryhiv2HLY594NMEMWu9IOaUjN3%22%2Csu",
     "category": "La Paz",
-    "number": 17
+    "number": 18
   }
 ]
