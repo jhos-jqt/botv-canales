@@ -108,7 +108,7 @@
     "url": "https://eu1.servers10.com:8081/ceacom/index.m3u8",
     "category": "Oruro",
     "number": 12,
-    "activate": false,
+    "enabled": true,
   },
   {
     "id": "test-hls-13",
@@ -120,75 +120,104 @@
     "number": 13
   },
   {
-  "id": "test-hls-14",
-  "name": "Conectatel Tv",
-  "logo": "https://i.imgur.com/eLf026p.jpeg",
-  "type": "HLS",
-  "url": "https://edge.enhdtv.com/conectatel/index.m3u8",
-  "category": "La Paz",
-  "number": 14
+    "id": "test-hls-14",
+    "name": "Conectatel Tv",
+    "logo": "https://i.imgur.com/eLf026p.jpeg",
+    "type": "HLS",
+    "url": "https://edge.enhdtv.com/conectatel/index.m3u8",
+    "category": "La Paz",
+    "number": 14
   },
   {
-  "id": "test-hls-15",
-  "name": "CTv",
-  "logo": "https://ctvbolivia.com/wp-content/uploads/2026/06/Red-Nacional-1280x507.png",
-  "type": "HLS",
-  "url": "https://streaming.ctvbolivia.com/app/ctv/ts:master.m3u8",
-  "category": "La Paz",
-  "number": 15
+    "id": "test-hls-15",
+    "name": "Coral Tv",
+    "logo": "https://i.imgur.com/eLf026p.jpeg",
+    "type": "HLS",
+    "url": "https://tv.mediacp.eu:8081/coraltv/index.m3u8",
+    "category": "La Paz",
+    "number": 15
   },
   {
-  "id": "test-hls-16",
-  "name": "Delta Tv",
-  "logo": "https://deltaboliviainstitucion.org/wp-content/uploads/2021/12/cropped-LOGO-DELTA-500-1.png",
-  "type": "HLS",
-  "url": "https://st.deltaboliviainstitucion.org:3778/hybrid/play.m3u8",
-  "category": "La Paz",
-  "number": 16
+    "id": "test-hls-16",
+    "name": "CTv",
+    "logo": "https://ctvbolivia.com/wp-content/uploads/2026/06/Red-Nacional-1280x507.png",
+    "type": "HLS",
+    "url": "https://streaming.ctvbolivia.com/app/ctv/ts:master.m3u8",
+    "category": "La Paz",
+    "number": 16
+  },
+  
+  {
+    "id": "test-hls-17",
+    "name": "CVC",
+    "logo": "https://i.imgur.com/taGdzLe.png",
+    "type": "HLS",
+    "url": "http://190.181.61.93:8000/play/a00p/index.m3u8",
+    "category": "La Paz",
+    "number": 17
   },
   {
-  "id": "test-hls-17",
+    "id": "test-hls-18",
+    "name": "Delta Tv",
+    "logo": "https://deltaboliviainstitucion.org/wp-content/uploads/2021/12/cropped-LOGO-DELTA-500-1.png",
+    "type": "HLS",
+    "url": "https://st.deltaboliviainstitucion.org:3778/hybrid/play.m3u8",
+    "category": "La Paz",
+    "number": 18
+  },
+  
+  {
+    "id": "test-hls-19",
+    "name": "Demoda",
+    "logo": "https://dmoda.com.bo/wp-content/uploads/2025/07/09-LOGO-EN-BLANCO-LIGHT-380-X-180-pixeles.png",
+    "type": "HLS",
+    "url": "https://master.tucableip.com/dmoda/index.m3u8",
+    "category": "Santa Cruz",
+    "number": 19
+  },
+  {
+  "id": "test-hls-20",
   "name": "DT Play",
   "logo": "https://www.deportetotal.com.bo/wp-content/plugins/dt-play/assets/img/dt-play-blanco.png",
   "type": "HLS",
   "url": "https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8",
   "category": "La Paz",
-  "number": 17
+  "number": 20
   },
   {
-    "id": "test-hls-18",
+    "id": "test-hls-21",
     "name": "F10 TV",
     "logo": "https://i.imgur.com/OEsT0KN.png",
     "type": "HLS",
     "url": "https://tv2.bitstreaming.net:3235/live/f10tvbolive_720p.m3u8",
     "category": "La Paz",
-    "number": 18
+    "number": 21
   },
   {
-    "id": "test-hls-19",
+    "id": "test-hls-22",
     "name": "Gigavision",
     "logo": "https://i.imgur.com/fE3BkcT.png",
     "type": "HLS",
     "url": "https://tv2.bitstreaming.net:3576/multi_live/play.m3u8",
     "category": "Santa Cruz",
-    "number": 19
+    "number": 22
   },
   {
-    "id": "test-hls-20",
+    "id": "test-hls-23",
     "name": "La Exitosa Riberalta",
     "logo": "https://laexitosariberalta.com/wp-content/uploads/2024/10/logoexitosa.png",
     "type": "HLS",
     "url": "https://ares.disfrutaenlared.com:1936/exitosa/exitosa/playlist.m3u8",
     "category": "Beni",
-    "number": 20
+    "number": 23
   },
   {
-    "id" : "test-hls-21"
+    "id" : "test-hls-24"
     "name": "Unitel TV LP",
     "logo": "https://integraciones.unitel.bo/v25/resources/unitel/images/png/logo-unitel-2026.png",
     "type": "HLS",
     "url": "https://mdstrm.com/live-stream-playlist/6928b14aaa768aad947bf65d.m3u8?_=1797336520304&dnt=true&dual_render=1&player=69132f19f5398246a0193ebe&uid=P1MnlKMSUQR9RTIS8V771BLXsVeGFXxC&sid=95PVGKTbLwuAhIniLnc8u7Bv35CrVL6a&pid=y27L0lryhiv2HLY594NMEMWu9IOaUjN3&an=lightning-player&at=web-app&av=v1.0.130&sc=0&ref=mdstrm.com&res=1600x900&ext_pb=0&CMCD=cid%3D%226928b14aaa768aad947bf65d%22%2Cmtp%3D500%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22y27L0lryhiv2HLY594NMEMWu9IOaUjN3%22%2Csu",
     "category": "La Paz",
-    "number": 21
+    "number": 24
   }
 ]
