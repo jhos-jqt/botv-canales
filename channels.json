@@ -101,22 +101,23 @@
     "number": 11
   },
   {
-  "id": "test-hls-12",
-  "name": "CEACOM Tv",
-  "logo": "https://www.ceacomtv.com/images/ceacom/logos/Logo%20CEACOM%2002%20icon.png",
-  "type": "HLS",
-  "url": "https://eu1.servers10.com:8081/ceacom/index.m3u8",
-  "category": "Oruro",
-  "number": 12
+    "id": "test-hls-12",
+    "name": "CEACOM Tv",
+    "logo": "https://www.ceacomtv.com/images/ceacom/logos/Logo%20CEACOM%2002%20icon.png",
+    "type": "HLS",
+    "url": "https://eu1.servers10.com:8081/ceacom/index.m3u8",
+    "category": "Oruro",
+    "number": 12,
+    "activate": false,
   },
   {
-  "id": "test-hls-13",
-  "name": "Cinerama Tv",
-  "logo": "https://cineramatvbo.com/assets/img/logo/cineramatvbo.webp",
-  "type": "HLS",
-  "url": "https://tv.cineramatvbo.com/hls/stream.m3u8",
-  "category": "La Paz",
-  "number": 13
+    "id": "test-hls-13",
+    "name": "Cinerama Tv",
+    "logo": "https://cineramatvbo.com/assets/img/logo/cineramatvbo.webp",
+    "type": "HLS",
+    "url": "https://tv.cineramatvbo.com/hls/stream.m3u8",
+    "category": "La Paz",
+    "number": 13
   },
   {
   "id": "test-hls-14",
