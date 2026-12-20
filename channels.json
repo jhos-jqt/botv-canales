@@ -176,48 +176,102 @@
     "number": 19
   },
   {
-  "id": "test-hls-20",
-  "name": "DT Play",
-  "logo": "https://www.deportetotal.com.bo/wp-content/plugins/dt-play/assets/img/dt-play-blanco.png",
-  "type": "HLS",
-  "url": "https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8",
-  "category": "La Paz",
-  "number": 20
+    "id": "test-hls-20",
+    "name": "DT Play",
+    "logo": "https://www.deportetotal.com.bo/wp-content/plugins/dt-play/assets/img/dt-play-blanco.png",
+    "type": "HLS",
+    "url": "https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8",
+    "category": "La Paz",
+    "number": 20
   },
   {
     "id": "test-hls-21",
+    "name": "EL DEBER",
+    "logo": "https://www.trabajopolis.bo/attachment/images/cw600_ch315_sw585_sh300_clfff_q100_id618378_8e3aaf1db590f10.jpeg",
+    "type": "HLS",
+    "url": "https://master.tucableip.com/eldebertv/index.m3u8",
+    "category": "Santa Cruz",
+    "number": 21
+  },
+  {
+    "id": "test-hls-22",
+    "name": "ENTEL Gol+",
+    "logo": "https://www.entel.bo/activos/assets/images/icons/icoENTGOL.png",
+    "type": "HLS",
+    "url": "http://186.33.57.100:8000/play/a2il/index.m3u8",
+    "category": "La Paz",
+    "number": 22
+  },
+  {
+    "id": "test-hls-23",
     "name": "F10 TV",
     "logo": "https://i.imgur.com/OEsT0KN.png",
     "type": "HLS",
     "url": "https://tv2.bitstreaming.net:3235/live/f10tvbolive_720p.m3u8",
     "category": "La Paz",
-    "number": 21
+    "number": 23
   },
   {
-    "id": "test-hls-22",
+    "id": "test-hls-24",
+    "name": "FAP TV",
+    "logo": "https://i.imgur.com/jZ7g58e.png",
+    "type": "HLS",
+    "url": "https://edge.enhdtv.com/faptv/index.m3u8",
+    "category": "La Paz",
+    "number": 24
+  },
+  {
+    "id": "test-hls-25",
     "name": "Gigavision",
     "logo": "https://i.imgur.com/fE3BkcT.png",
     "type": "HLS",
     "url": "https://tv2.bitstreaming.net:3576/multi_live/play.m3u8",
     "category": "Santa Cruz",
-    "number": 22
+    "number": 25
   },
   {
-    "id": "test-hls-23",
+    "id": "test-hls-26",
+    "name": "GoGoPlayTv",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/b/ba/Gogoplay_TV.jpg",
+    "type": "HLS",
+    "url": "https://183.giatvcdn.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/chunks.m3u8",
+    "category": "Cochabamba",
+    "number": 26
+  },
+  {
+    "id": "test-hls-27",
+    "name": "Imperial Tv",
+    "logo": "https://i.ibb.co/8XHSVWY/IMG-20210613-153444.png",
+    "type": "HLS",
+    "url": "https://tv.centaurychile.com/imperial/streams/EnCyCiwNLsqEQ2kv2852222720686498.m3u8",
+    "category": "Potosí",
+    "number": 27
+  },
+  {
+    "id": "test-hls-28",
+    "name": "Interactivo Tv",
+    "logo": "https://i.imgur.com/sGOSDo2.jpeg",
+    "type": "HLS",
+    "url": "https://mist89.homestreamiptv.com/hls/interactivotv2/index.m3u8",
+    "category": "Potosí",
+    "number": 28
+  },
+  {
+    "id": "test-hls-29",
     "name": "La Exitosa Riberalta",
     "logo": "https://laexitosariberalta.com/wp-content/uploads/2024/10/logoexitosa.png",
     "type": "HLS",
     "url": "https://ares.disfrutaenlared.com:1936/exitosa/exitosa/playlist.m3u8",
     "category": "Beni",
-    "number": 23
+    "number": 29
   },
   {
-    "id" : "test-hls-24"
+    "id" : "test-hls-40"
     "name": "Unitel TV LP",
     "logo": "https://integraciones.unitel.bo/v25/resources/unitel/images/png/logo-unitel-2026.png",
     "type": "HLS",
     "url": "https://mdstrm.com/live-stream-playlist/6928b14aaa768aad947bf65d.m3u8?_=1797336520304&dnt=true&dual_render=1&player=69132f19f5398246a0193ebe&uid=P1MnlKMSUQR9RTIS8V771BLXsVeGFXxC&sid=95PVGKTbLwuAhIniLnc8u7Bv35CrVL6a&pid=y27L0lryhiv2HLY594NMEMWu9IOaUjN3&an=lightning-player&at=web-app&av=v1.0.130&sc=0&ref=mdstrm.com&res=1600x900&ext_pb=0&CMCD=cid%3D%226928b14aaa768aad947bf65d%22%2Cmtp%3D500%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22y27L0lryhiv2HLY594NMEMWu9IOaUjN3%22%2Csu",
     "category": "La Paz",
-    "number": 24
+    "number": 40
   }
 ]
