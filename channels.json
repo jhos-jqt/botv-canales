@@ -16,8 +16,7 @@
     "url": "https://stv2.boliviaplay.com.bo/hls/stream.m3u8",
     "category": "La Paz",
     "number": 2
-  },
-  
+  },  
   {
     "id": "test-hls-3",
     "name": "As Contenidos",
@@ -146,7 +145,6 @@
     "category": "La Paz",
     "number": 16
   },
-  
   {
     "id": "test-hls-17",
     "name": "CVC",
@@ -165,7 +163,6 @@
     "category": "La Paz",
     "number": 18
   },
-  
   {
     "id": "test-hls-19",
     "name": "Demoda",
@@ -264,6 +261,33 @@
     "url": "https://ares.disfrutaenlared.com:1936/exitosa/exitosa/playlist.m3u8",
     "category": "Beni",
     "number": 29
+  },
+  {
+    "id": "test-hls-30",
+    "name": "Mix Bolivia",
+    "logo": "https://gogoplayplus.com/images/boton%20mix%203g-u437163-fr4.jpg?crc=223400029",
+    "type": "HLS",
+    "url": "https://183.giatvcdn.com/giatv/giatv-mixboliviatv/mixboliviatv/chunks.m3u8",
+    "category": "Cochabamba",
+    "number": 30
+  },
+  {
+    "id": "test-hls-31",
+    "name": "Palenque TV",
+    "logo": "https://i.imgur.com/wAIBvaO.png",
+    "type": "HLS",
+    "url": "https://tv.bitstreaming.net:3234/live/palenquetvlive.m3u8",
+    "category": "Cochabamba",
+    "number": 31
+  },
+  {
+    "id": "test-hls-32",
+    "name": "Plus TLT",
+    "logo": "https://plustlt.tv/wp-content/uploads/2026/07/cropped-PLUSTLT_LOGO-2.png",
+    "type": "HLS",
+    "url": "http://190.181.61.93:8000/play/a007/index.m3u8",
+    "category": "Tarija",
+    "number": 32
   },
   {
     "id" : "test-hls-40"
