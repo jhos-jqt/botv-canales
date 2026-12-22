@@ -461,12 +461,84 @@
     "number": 51
   },
   {
-    "id" : "test-hls-52"
+    "id": "test-hls-52",
+    "name": "TVU Internacional",
+    "logo": "https://tvu.umsa.bo/documents/780216/12171558/Logo+TVU-Int.png/b67c9c61-7516-e38a-a425-72e61f3824c6?t=1751574228493",
+    "type": "HLS",
+    "url": "https://edge.enhdtv.com/8026/index.m3u8",
+    "category": "La Paz",
+    "number": 52
+  },
+  {
+    "id": "test-hls-53",
+    "name": "TVU UMSA",
+    "logo": "https://tvu.umsa.bo/documents/780216/12171558/logo+tvu+icon.png/4367e79e-4541-d340-0e82-3943b73e7b18?t=1747686917412",
+    "type": "HLS",
+    "url": "https://edge.enhdtv.com/8190/index.m3u8",
+    "category": "La Paz",
+    "number": 53
+  },
+  {
+    "id": "test-hls-54",
+    "name": "TVU UMSA",
+    "logo": "https://unifranz.edu.bo/wp-content/themes/unifranz-web/public/images/logos/logo-light-min.442cee.svg",
+    "type": "HLS",
+    "url": "https://edge.enhdtv.com/8192/index.m3u8",
+    "category": "La Paz",
+    "number": 54
+  },
+  {
+    "id" : "test-hls-55"
     "name": "Unitel TV LP",
     "logo": "https://integraciones.unitel.bo/v25/resources/unitel/images/png/logo-unitel-2026.png",
     "type": "HLS",
     "url": "https://mdstrm.com/live-stream-playlist/6928b14aaa768aad947bf65d.m3u8?_=1797336520304&dnt=true&dual_render=1&player=69132f19f5398246a0193ebe&uid=P1MnlKMSUQR9RTIS8V771BLXsVeGFXxC&sid=95PVGKTbLwuAhIniLnc8u7Bv35CrVL6a&pid=y27L0lryhiv2HLY594NMEMWu9IOaUjN3&an=lightning-player&at=web-app&av=v1.0.130&sc=0&ref=mdstrm.com&res=1600x900&ext_pb=0&CMCD=cid%3D%226928b14aaa768aad947bf65d%22%2Cmtp%3D500%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22y27L0lryhiv2HLY594NMEMWu9IOaUjN3%22%2Csu",
     "category": "La Paz",
-    "number": 52
+    "number": 55
+  },
+  {
+    "id" : "test-hls-56"
+    "name": "UPEA TV",
+    "logo": "https://tvadmin.upea.bo/storage/imagenes_institucion/imagen_institucion_66cd025754fcb.png",
+    "type": "HLS",
+    "url": "https://tvstream.upea.bo/hls/oSs0jSWumTFIIVY97559.m3u8",
+    "category": "La Paz",
+    "number": 56
+  },
+  {
+    "id" : "test-hls-57"
+    "name": "Vos TV",
+    "logo": "https://i.imgur.com/Cm1Xjeq.png",
+    "type": "HLS",
+    "url": "https://edge.enhdtv.com/vostv/index.m3u8",
+    "category": "La Paz",
+    "number": 57
+  },
+  {
+    "id" : "test-hls-58"
+    "name": "Vos TV",
+    "logo": "https://i.imgur.com/Cm1Xjeq.png",
+    "type": "HLS",
+    "url": "https://edge.enhdtv.com/vostv/index.m3u8",
+    "category": "La Paz",
+    "number": 58
+  },  
+  {
+    "id" : "test-hls-59"
+    "name": "VTV Canal 17",
+    "logo": "https://i.imgur.com/TUhFzql.png",
+    "type": "HLS",
+    "url": "http://190.181.61.93:8000/play/a00f/index.m3u8",
+    "category": "La Paz",
+    "number": 59
+  },
+  {
+    "id" : "test-hls-60"
+    "name": "Zuraca TV",
+    "logo": "https://i.imgur.com/NsNytWD.jpeg",
+    "type": "HLS",
+    "url": "https://tv3.bitstreaming.net:3680/live/zuracatvlive.m3u8",
+    "category": "La Paz",
+    "number": 60
   }
 ]
