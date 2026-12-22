@@ -488,7 +488,7 @@
     "number": 54
   },
   {
-    "id" : "test-hls-55"
+    "id" : "test-hls-55",
     "name": "Unitel TV LP",
     "logo": "https://integraciones.unitel.bo/v25/resources/unitel/images/png/logo-unitel-2026.png",
     "type": "HLS",
@@ -497,7 +497,7 @@
     "number": 55
   },
   {
-    "id" : "test-hls-56"
+    "id" : "test-hls-56",
     "name": "UPEA TV",
     "logo": "https://tvadmin.upea.bo/storage/imagenes_institucion/imagen_institucion_66cd025754fcb.png",
     "type": "HLS",
@@ -506,7 +506,7 @@
     "number": 56
   },
   {
-    "id" : "test-hls-57"
+    "id" : "test-hls-57",
     "name": "Vos TV",
     "logo": "https://i.imgur.com/Cm1Xjeq.png",
     "type": "HLS",
@@ -515,7 +515,7 @@
     "number": 57
   },
   {
-    "id" : "test-hls-58"
+    "id" : "test-hls-58",
     "name": "Vos TV",
     "logo": "https://i.imgur.com/Cm1Xjeq.png",
     "type": "HLS",
@@ -524,7 +524,7 @@
     "number": 58
   },  
   {
-    "id" : "test-hls-59"
+    "id" : "test-hls-59",
     "name": "VTV Canal 17",
     "logo": "https://i.imgur.com/TUhFzql.png",
     "type": "HLS",
@@ -533,7 +533,7 @@
     "number": 59
   },
   {
-    "id" : "test-hls-60"
+    "id" : "test-hls-60",
     "name": "Zuraca TV",
     "logo": "https://i.imgur.com/NsNytWD.jpeg",
     "type": "HLS",
