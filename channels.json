@@ -1,6 +1,6 @@
 [
   {
-    "id": "test-hls-1",
+    "id": "abya-yala",
     "name": "Abya Yala TV",
     "logo": "https://abyayala.tv.bo/wp-content/uploads/2024/04/MOSCA-BLANCA-OK-308x189.png",
     "type": "HLS",
@@ -9,16 +9,16 @@
     "number": 1
   },
   {
-    "id": "test-hls-2",
+    "id": "amitel",
     "name": "Amitel TV",
     "logo": "https://www.agendaminera.com/wp-content/uploads/2024/06/agenda-minera-AMITEL-tv-logo-2024.png.webp",
     "type": "HLS",
     "url": "https://stv2.boliviaplay.com.bo/hls/stream.m3u8",
     "category": "La Paz",
     "number": 2
-  },  
+  },
   {
-    "id": "test-hls-3",
+    "id": "as-contenidos",
     "name": "As Contenidos",
     "logo": "https://ascontenidos.com.bo/wp-content/uploads/2026/07/LOGO-BLANCO-WEB.png",
     "type": "HLS",
@@ -27,16 +27,16 @@
     "number": 3
   },
   {
-    "id": "test-hls-4",
+    "id": "asi-es",
     "name": "Asi es TV",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR50jV2NH44YJfeKVc5OVGyH_PZbBBlEVWwkIs75aZSot0BKf28SYG99gcF&s=10",
+    "logo": "https://asies.tv.bo/logo_asi_es_tv.png",
     "type": "HLS",
     "url": "https://edge.enhdtv.com/asiestv/index.m3u8",
     "category": "La Paz",
     "number": 4
   },
   {
-    "id": "test-hls-5",
+    "id": "atb",
     "name": "ATB",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Logo_de_ATB_Bolivia_desde_2026..png",
     "type": "HLS",
@@ -45,7 +45,7 @@
     "number": 5
   },
   {
-    "id": "test-hls-6",
+    "id": "audiokiss",
     "name": "Audiokiss",
     "logo": "https://www.audiokiss.com/audiokiss/wp-content/uploads/sites/4/2021/02/Audio_kiss800-768x405.png",
     "type": "HLS",
@@ -54,7 +54,7 @@
     "number": 6
   },
   {
-    "id": "test-hls-7",
+    "id": "ayni",
     "name": "Ayni TV",
     "logo": "https://i.ibb.co/SPCkBR8/ayni-tv-bo.png",
     "type": "HLS",
@@ -63,7 +63,7 @@
     "number": 7
   },
   {
-    "id": "test-hls-8",
+    "id": "bolivia-tv",
     "name": "Bolivia TV",
     "logo": "https://www.boliviatv.bo/principal/images/logos/NuevoLogo.png",
     "type": "HLS",
@@ -72,7 +72,7 @@
     "number": 8
   },
   {
-    "id": "test-hls-9",
+    "id": "bolivision",
     "name": "Bolivision TV",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/7/75/Bolivisi%C3%B3n2025.png",
     "type": "HLS",
@@ -81,7 +81,7 @@
     "number": 9
   },
   {
-    "id": "test-hls-10",
+    "id": "cadena-a",
     "name": "Cadena A",
     "logo": "https://www.cadenaa.tv/wp-content/uploads/2022/03/logoaweb-1024x278.png",
     "type": "HLS",
@@ -90,7 +90,7 @@
     "number": 10
   },
   {
-    "id": "test-hls-11",
+    "id": "abe",
     "name": "Canal ABE",
     "logo": "https://i.imgur.com/NAvMyZK.png",
     "type": "HLS",
@@ -99,7 +99,7 @@
     "number": 11
   },
   {
-    "id": "test-hls-12",
+    "id": "ceacom",
     "name": "CEACOM TV",
     "logo": "https://www.ceacomtv.com/images/ceacom/logos/Logo%20CEACOM%2002%20icon.png",
     "type": "HLS",
@@ -109,7 +109,7 @@
     "enabled": true
   },
   {
-    "id": "test-hls-13",
+    "id": "cinerama",
     "name": "Cinerama TV",
     "logo": "https://cineramatvbo.com/assets/img/logo/cineramatvbo.webp",
     "type": "HLS",
@@ -118,7 +118,7 @@
     "number": 13
   },
   {
-    "id": "test-hls-14",
+    "id": "conectatel",
     "name": "Conectatel TV",
     "logo": "https://i.imgur.com/eLf026p.jpeg",
     "type": "HLS",
@@ -127,16 +127,16 @@
     "number": 14
   },
   {
-    "id": "test-hls-15",
+    "id": "coral",
     "name": "Coral TV",
-    "logo": "https://i.imgur.com/eLf026p.jpeg",
+    "logo": "https://i.ibb.co/xDrc5MD/CORALTv.png",
     "type": "HLS",
     "url": "https://tv.mediacp.eu:8081/coraltv/index.m3u8",
     "category": "La Paz",
     "number": 15
   },
   {
-    "id": "test-hls-16",
+    "id": "ctv",
     "name": "CTV",
     "logo": "https://ctvbolivia.com/wp-content/uploads/2026/06/Red-Nacional-1280x507.png",
     "type": "HLS",
@@ -145,7 +145,7 @@
     "number": 16
   },
   {
-    "id": "test-hls-17",
+    "id": "cvc",
     "name": "CVC",
     "logo": "https://i.imgur.com/taGdzLe.png",
     "type": "HLS",
@@ -154,7 +154,7 @@
     "number": 17
   },
   {
-    "id": "test-hls-18",
+    "id": "delta",
     "name": "Delta TV",
     "logo": "https://deltaboliviainstitucion.org/wp-content/uploads/2021/12/cropped-LOGO-DELTA-500-1.png",
     "type": "HLS",
@@ -163,7 +163,7 @@
     "number": 18
   },
   {
-    "id": "test-hls-19",
+    "id": "demoda",
     "name": "Demoda",
     "logo": "https://dmoda.com.bo/wp-content/uploads/2025/07/09-LOGO-EN-BLANCO-LIGHT-380-X-180-pixeles.png",
     "type": "HLS",
@@ -172,7 +172,7 @@
     "number": 19
   },
   {
-    "id": "test-hls-20",
+    "id": "dt-play",
     "name": "DT Play",
     "logo": "https://www.deportetotal.com.bo/wp-content/plugins/dt-play/assets/img/dt-play-blanco.png",
     "type": "HLS",
@@ -181,7 +181,7 @@
     "number": 20
   },
   {
-    "id": "test-hls-21",
+    "id": "el-deber",
     "name": "EL DEBER",
     "logo": "https://www.trabajopolis.bo/attachment/images/cw600_ch315_sw585_sh300_clfff_q100_id618378_8e3aaf1db590f10.jpeg",
     "type": "HLS",
@@ -190,7 +190,7 @@
     "number": 21
   },
   {
-    "id": "test-hls-22",
+    "id": "entel",
     "name": "ENTEL Gol+",
     "logo": "https://www.entel.bo/activos/assets/images/icons/icoENTGOL.png",
     "type": "HLS",
@@ -199,7 +199,7 @@
     "number": 22
   },
   {
-    "id": "test-hls-23",
+    "id": "f10",
     "name": "F10 TV",
     "logo": "https://i.imgur.com/OEsT0KN.png",
     "type": "HLS",
@@ -208,7 +208,7 @@
     "number": 23
   },
   {
-    "id": "test-hls-24",
+    "id": "fap",
     "name": "FAP TV",
     "logo": "https://i.imgur.com/jZ7g58e.png",
     "type": "HLS",
@@ -217,7 +217,7 @@
     "number": 24
   },
   {
-    "id": "test-hls-25",
+    "id": "gigavision",
     "name": "Gigavision",
     "logo": "https://i.imgur.com/fE3BkcT.png",
     "type": "HLS",
@@ -226,7 +226,7 @@
     "number": 25
   },
   {
-    "id": "test-hls-26",
+    "id": "gogoplay",
     "name": "GoGoPlayTv",
     "logo": "https://static.wikia.nocookie.net/logopedia/images/b/ba/Gogoplay_TV.jpg",
     "type": "HLS",
@@ -235,7 +235,7 @@
     "number": 26
   },
   {
-    "id": "test-hls-27",
+    "id": "imperial",
     "name": "Imperial TV",
     "logo": "https://i.ibb.co/8XHSVWY/IMG-20210613-153444.png",
     "type": "HLS",
@@ -244,7 +244,7 @@
     "number": 27
   },
   {
-    "id": "test-hls-28",
+    "id": "interactivo",
     "name": "Interactivo TV",
     "logo": "https://i.imgur.com/sGOSDo2.jpeg",
     "type": "HLS",
@@ -253,7 +253,7 @@
     "number": 28
   },
   {
-    "id": "test-hls-29",
+    "id": "exitosa-riberalta",
     "name": "La Exitosa Riberalta",
     "logo": "https://laexitosariberalta.com/wp-content/uploads/2024/10/logoexitosa.png",
     "type": "HLS",
@@ -262,7 +262,7 @@
     "number": 29
   },
   {
-    "id": "test-hls-30",
+    "id": "mix-bolivia",
     "name": "Mix Bolivia",
     "logo": "https://gogoplayplus.com/images/boton%20mix%203g-u437163-fr4.jpg?crc=223400029",
     "type": "HLS",
@@ -271,7 +271,7 @@
     "number": 30
   },
   {
-    "id": "test-hls-31",
+    "id": "palenque",
     "name": "Palenque TV",
     "logo": "https://i.imgur.com/wAIBvaO.png",
     "type": "HLS",
@@ -280,7 +280,7 @@
     "number": 31
   },
   {
-    "id": "test-hls-32",
+    "id": "plus-tlt",
     "name": "Plus TLT",
     "logo": "https://plustlt.tv/wp-content/uploads/2026/07/cropped-PLUSTLT_LOGO-2.png",
     "type": "HLS",
@@ -289,7 +289,7 @@
     "number": 32
   },
   {
-    "id": "test-hls-33",
+    "id": "poder-de-dios",
     "name": "Poder de Dios TV",
     "logo": "https://i.imgur.com/jUfRz3L.png",
     "type": "HLS",
@@ -298,7 +298,7 @@
     "number": 33
   },
   {
-    "id": "test-hls-34",
+    "id": "ptv",
     "name": "PTV",
     "logo": "https://i.imgur.com/vPvR7dX.png",
     "type": "HLS",
@@ -307,7 +307,7 @@
     "number": 34
   },
   {
-    "id": "test-hls-35",
+    "id": "radio-centro",
     "name": "Radio Centro",
     "logo": "https://static2.mytuner.mobi/media/tvos_radios/574/radio-centro-fm.e939fb1e.png",
     "type": "HLS",
@@ -316,7 +316,7 @@
     "number": 35
   },
   {
-    "id": "test-hls-36",
+    "id": "radio-clasica",
     "name": "Radio Clasica",
     "logo": "https://radioclasicapotosi.com/players/nexoplayer/assets/logo.png",
     "type": "HLS",
@@ -325,7 +325,7 @@
     "number": 36
   },
   {
-    "id": "test-hls-37",
+    "id": "radio-umsa",
     "name": "Radio Universitaria San Andres",
     "logo": "https://tvu.umsa.bo/documents/780216/0/LogoRUSA+%283%29.jpg",
     "type": "HLS",
@@ -334,7 +334,7 @@
     "number": 37
   },
   {
-    "id": "test-hls-38",
+    "id": "red-america",
     "name": "Red America TV",
     "logo": "https://i.imgur.com/qYNmeDe.png",
     "type": "HLS",
@@ -343,7 +343,7 @@
     "number": 38
   },
   {
-    "id": "test-hls-39",
+    "id": "red-cctv",
     "name": "Red CCTV",
     "logo": "https://i.imgur.com/YC5FRmq.png",
     "type": "HLS",
@@ -352,25 +352,25 @@
     "number": 39
   },
   {
-    "id": "test-hls-40",
+    "id": "red-uno-lp",
     "name": "Red UNO LP",
-    "logo": "https://static.wikia.nocookie.net/logopedia/images/a/ae/Red_Uno.svg",
+    "logo": "https://pbs.twimg.com/profile_images/1753180785329233921/WMrMJGgP.jpg",
     "type": "HLS",
     "url": "http://190.181.61.93:8000/play/a003/index.m3u8",
     "category": "La Paz",
     "number": 40
   },
   {
-    "id": "test-hls-41",
+    "id": "red-uno-scz",
     "name": "Red UNO SCZ",
-    "logo": "https://static.wikia.nocookie.net/logopedia/images/a/ae/Red_Uno.svg",
+    "logo": "https://pbs.twimg.com/profile_images/1753180785329233921/WMrMJGgP.jpg",
     "type": "HLS",
     "url": "http://190.181.61.93:8000/play/a002/index.m3u8",
     "category": "Santa Cruz",
     "number": 41
   },
   {
-    "id": "test-hls-42",
+    "id": "red-advenir",
     "name": "Red ADvenir TV",
     "logo": "https://i.imgur.com/WGkMt2j.png",
     "type": "HLS",
@@ -379,7 +379,7 @@
     "number": 42
   },
   {
-    "id": "test-hls-43",
+    "id": "rtp",
     "name": "RTP",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/1/14/Rtpbolivia2021.png",
     "type": "HLS",
@@ -388,7 +388,7 @@
     "number": 43
   },
   {
-    "id": "test-hls-44",
+    "id": "siglo-xxi",
     "name": "Siglo XXI TV",
     "logo": "https://i.imgur.com/d1N2WzD.png",
     "type": "HLS",
@@ -397,7 +397,7 @@
     "number": 44
   },
   {
-    "id": "test-hls-45",
+    "id": "tele-6",
     "name": "TELE 6",
     "logo": "https://i.imgur.com/p7tt72X.png",
     "type": "HLS",
@@ -406,16 +406,16 @@
     "number": 45
   },
   {
-    "id": "test-hls-46",
+    "id": "tl-estrella",
     "name": "TL Estrella",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDIOdZQVyJJtNu7GreGV8jwqEDJO8TRTzSRZHr0oQ2AOty82hMUDrAZWTI&s=10",
+    "logo": "",
     "type": "HLS",
     "url": "https://edge.enhdtv.com/teleestrella/index.m3u8",
     "category": "La Paz",
     "number": 46
   },
   {
-    "id": "test-hls-47",
+    "id": "tv-latina",
     "name": "TV Latina",
     "logo": "https://i.imgur.com/V6wxEdh.png",
     "type": "HLS",
@@ -424,7 +424,7 @@
     "number": 47
   },
   {
-    "id": "test-hls-48",
+    "id": "tv-off",
     "name": "TV OFF",
     "logo": "https://i.imgur.com/vBe1GgI.png",
     "type": "HLS",
@@ -433,7 +433,7 @@
     "number": 48
   },
   {
-    "id": "test-hls-49",
+    "id": "tv-show",
     "name": "TV Show",
     "logo": "https://i.ibb.co/nnsYJCq/IMG-20210731-094609.png",
     "type": "HLS",
@@ -442,7 +442,7 @@
     "number": 49
   },
   {
-    "id": "test-hls-50",
+    "id": "tvu-pando",
     "name": "TVU Pando",
     "logo": "https://i.imgur.com/p5IqKnB.png",
     "type": "HLS",
@@ -451,7 +451,7 @@
     "number": 50
   },
   {
-    "id": "test-hls-51",
+    "id": "tvu-sucre",
     "name": "TVU Sucre",
     "logo": "https://i.imgur.com/7c0b4Y4.png",
     "type": "HLS",
@@ -460,7 +460,7 @@
     "number": 51
   },
   {
-    "id": "test-hls-52",
+    "id": "tvu-internacional",
     "name": "TVU Internacional",
     "logo": "https://tvu.umsa.bo/documents/780216/12171558/Logo+TVU-Int.png/b67c9c61-7516-e38a-a425-72e61f3824c6?t=1751574228493",
     "type": "HLS",
@@ -469,7 +469,7 @@
     "number": 52
   },
   {
-    "id": "test-hls-53",
+    "id": "tvu-umsa",
     "name": "TVU UMSA",
     "logo": "https://tvu.umsa.bo/documents/780216/12171558/logo+tvu+icon.png/4367e79e-4541-d340-0e82-3943b73e7b18?t=1747686917412",
     "type": "HLS",
@@ -478,7 +478,7 @@
     "number": 53
   },
   {
-    "id": "test-hls-54",
+    "id": "unifranz",
     "name": "UNIFRANZ",
     "logo": "https://unifranz.edu.bo/wp-content/themes/unifranz-web/public/images/logos/logo-light-min.442cee.svg",
     "type": "HLS",
@@ -487,7 +487,7 @@
     "number": 54
   },
   {
-    "id" : "test-hls-55",
+    "id" : "unitel-tv",
     "name": "Unitel TV LP",
     "logo": "https://integraciones.unitel.bo/v25/resources/unitel/images/png/logo-unitel-2026.png",
     "type": "HLS",
@@ -496,7 +496,7 @@
     "number": 55
   },
   {
-    "id" : "test-hls-56",
+    "id" : "upea-tv",
     "name": "UPEA TV",
     "logo": "https://tvadmin.upea.bo/storage/imagenes_institucion/imagen_institucion_66cd025754fcb.png",
     "type": "HLS",
@@ -505,16 +505,16 @@
     "number": 56
   },
   {
-    "id" : "test-hls-57",
+    "id" : "vost-tv",
     "name": "Vos TV",
     "logo": "https://i.imgur.com/Cm1Xjeq.png",
     "type": "HLS",
     "url": "https://edge.enhdtv.com/vostv/index.m3u8",
     "category": "La Paz",
     "number": 57
-  }, 
+  },
   {
-    "id" : "test-hls-58",
+    "id" : "vtv",
     "name": "VTV Canal 17",
     "logo": "https://i.imgur.com/TUhFzql.png",
     "type": "HLS",
@@ -523,7 +523,7 @@
     "number": 58
   },
   {
-    "id" : "test-hls-59",
+    "id" : "zuraca",
     "name": "Zuraca TV",
     "logo": "https://i.imgur.com/NsNytWD.jpeg",
     "type": "HLS",
