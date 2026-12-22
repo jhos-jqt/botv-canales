@@ -434,7 +434,7 @@
   },
   {
     "id": "test-hls-49",
-    "name": "TV OFF",
+    "name": "TV Show",
     "logo": "https://i.ibb.co/nnsYJCq/IMG-20210731-094609.png",
     "type": "HLS",
     "url": "http://tv.istbolivia.com:1935/tvshow/tvshow/playlist.m3u8",
@@ -447,7 +447,7 @@
     "logo": "https://i.imgur.com/p5IqKnB.png",
     "type": "HLS",
     "url": "http://190.181.61.93:8000/play/a006/index.m3u8",
-    "category": "Oruro",
+    "category": "Pando",
     "number": 50
   },
   {
@@ -456,7 +456,7 @@
     "logo": "https://i.imgur.com/7c0b4Y4.png",
     "type": "HLS",
     "url": "http://190.181.61.93:8000/play/a008/index.m3u8",
-    "category": "Oruro",
+    "category": "Sucre",
     "number": 51
   },
   {
@@ -479,7 +479,7 @@
   },
   {
     "id": "test-hls-54",
-    "name": "TVU UMSA",
+    "name": "UNIFRANZ",
     "logo": "https://unifranz.edu.bo/wp-content/themes/unifranz-web/public/images/logos/logo-light-min.442cee.svg",
     "type": "HLS",
     "url": "https://edge.enhdtv.com/8192/index.m3u8",
@@ -491,7 +491,7 @@
     "name": "Unitel TV LP",
     "logo": "https://integraciones.unitel.bo/v25/resources/unitel/images/png/logo-unitel-2026.png",
     "type": "HLS",
-    "url": "https://mdstrm.com/live-stream-playlist/6928b14aaa768aad947bf65d.m3u8?_=1797336520304&dnt=true&dual_render=1&player=69132f19f5398246a0193ebe&uid=P1MnlKMSUQR9RTIS8V771BLXsVeGFXxC&sid=95PVGKTbLwuAhIniLnc8u7Bv35CrVL6a&pid=y27L0lryhiv2HLY594NMEMWu9IOaUjN3&an=lightning-player&at=web-app&av=v1.0.130&sc=0&ref=mdstrm.com&res=1600x900&ext_pb=0&CMCD=cid%3D%226928b14aaa768aad947bf65d%22%2Cmtp%3D500%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22y27L0lryhiv2HLY594NMEMWu9IOaUjN3%22%2Csu",
+    "url": "https://edge.enhdtv.com/global/index.m3u8",
     "category": "La Paz",
     "number": 55
   },
@@ -512,32 +512,23 @@
     "url": "https://edge.enhdtv.com/vostv/index.m3u8",
     "category": "La Paz",
     "number": 57
-  },
+  }, 
   {
     "id" : "test-hls-58",
-    "name": "Vos TV",
-    "logo": "https://i.imgur.com/Cm1Xjeq.png",
-    "type": "HLS",
-    "url": "https://edge.enhdtv.com/vostv/index.m3u8",
-    "category": "La Paz",
-    "number": 58
-  },  
-  {
-    "id" : "test-hls-59",
     "name": "VTV Canal 17",
     "logo": "https://i.imgur.com/TUhFzql.png",
     "type": "HLS",
     "url": "http://190.181.61.93:8000/play/a00f/index.m3u8",
     "category": "La Paz",
-    "number": 59
+    "number": 58
   },
   {
-    "id" : "test-hls-60",
+    "id" : "test-hls-59",
     "name": "Zuraca TV",
     "logo": "https://i.imgur.com/NsNytWD.jpeg",
     "type": "HLS",
     "url": "https://tv3.bitstreaming.net:3680/live/zuracatvlive.m3u8",
     "category": "La Paz",
-    "number": 60
+    "number": 59
   }
 ]
