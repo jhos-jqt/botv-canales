@@ -44,7 +44,6 @@
     "category": "La Paz",
     "number": 5
   },
-  
   {
     "id": "test-hls-6",
     "name": "Audiokiss",
@@ -107,7 +106,7 @@
     "url": "https://eu1.servers10.com:8081/ceacom/index.m3u8",
     "category": "Oruro",
     "number": 12,
-    "enabled": true,
+    "enabled": true
   },
   {
     "id": "test-hls-13",
