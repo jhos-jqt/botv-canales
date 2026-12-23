@@ -193,9 +193,10 @@
     "name": "ENTEL Gol+",
     "logo": "https://www.entel.bo/activos/assets/images/icons/icoENTGOL.png",
     "type": "HLS",
-    "url": "http://186.33.57.100:8000/play/a2il/index.m3u8",
+    "url": "",
     "category": "La Paz",
-    "number": 22
+    "number": 22,
+    "enabled": false
   },
   {
     "id": "f10",
