@@ -262,13 +262,22 @@
     "number": 29
   },
   {
+    "id": "max-anime",
+    "name": "Max Anime",
+    "logo": "https://i.ibb.co/G40kMv58/mx-AN45.jpg",
+    "type": "HLS",
+    "url": "https://cdnlive.klicgo.net/maxanime/live/playlist_dvr.m3u8",
+    "category": "Internacional",
+    "number": 30
+  },
+  {
     "id": "mix-bolivia",
     "name": "Mix Bolivia",
     "logo": "https://gogoplayplus.com/images/boton%20mix%203g-u437163-fr4.jpg?crc=223400029",
     "type": "HLS",
     "url": "https://183.giatvcdn.com/giatv/giatv-mixboliviatv/mixboliviatv/chunks.m3u8",
     "category": "Cochabamba",
-    "number": 30
+    "number": 31
   },
   {
     "id": "palenque",
@@ -277,7 +286,7 @@
     "type": "HLS",
     "url": "https://tv.bitstreaming.net:3234/live/palenquetvlive.m3u8",
     "category": "Cochabamba",
-    "number": 31
+    "number": 32
   },
   {
     "id": "plus-tlt",
@@ -286,7 +295,7 @@
     "type": "HLS",
     "url": "http://190.181.61.93:8000/play/a007/index.m3u8",
     "category": "Tarija",
-    "number": 32
+    "number": 33
   },
   {
     "id": "poder-de-dios",
@@ -295,7 +304,7 @@
     "type": "HLS",
     "url": "https://s3.tvdatta.com:3846/live/poderdedioslive.m3u8",
     "category": "La Paz",
-    "number": 33
+    "number": 34
   },
   {
     "id": "ptv",
@@ -304,7 +313,7 @@
     "type": "HLS",
     "url": "https://tv3.bitstreaming.net/hls/ptv-bolivia.m3u8",
     "category": "La Paz",
-    "number": 34
+    "number": 35
   },
   {
     "id": "radio-centro",
@@ -313,7 +322,7 @@
     "type": "HLS",
     "url": "https://streamlov.alsolnet.com/grupocentrobo/live/playlist.m3u8",
     "category": "Cochabamba",
-    "number": 35
+    "number": 36
   },
   {
     "id": "radio-clasica",
@@ -322,7 +331,7 @@
     "type": "HLS",
     "url": "https://ares.disfrutaenlared.com:1936/clasica/clasica/playlist.m3u8",
     "category": "Potosí",
-    "number": 36
+    "number": 37
   },
   {
     "id": "radio-umsa",
@@ -331,7 +340,7 @@
     "type": "HLS",
     "url": "https://edge.enhdtv.com/8054/index.m3u8",
     "category": "La Paz",
-    "number": 37
+    "number": 38
   },
   {
     "id": "red-america",
@@ -340,7 +349,7 @@
     "type": "HLS",
     "url": "https://edge.enhdtv.com/redamerica/index.m3u8",
     "category": "La Paz",
-    "number": 38
+    "number": 39
   },
   {
     "id": "red-cctv",
@@ -349,7 +358,7 @@
     "type": "HLS",
     "url": "https://ares.disfrutaenlared.com:1936/redcctv/redcctv/playlist.m3u8",
     "category": "Cochabamba",
-    "number": 39
+    "number": 40
   },
   {
     "id": "red-uno-lp",
@@ -358,7 +367,7 @@
     "type": "HLS",
     "url": "http://190.181.61.93:8000/play/a003/index.m3u8",
     "category": "La Paz",
-    "number": 40
+    "number": 41
   },
   {
     "id": "red-uno-scz",
@@ -367,7 +376,7 @@
     "type": "HLS",
     "url": "http://190.181.61.93:8000/play/a002/index.m3u8",
     "category": "Santa Cruz",
-    "number": 41
+    "number": 42
   },
   {
     "id": "red-advenir",
@@ -376,7 +385,7 @@
     "type": "HLS",
     "url": "http://streamer1.streamhost.org:1935/salive/GMIredadvenirm/playlist.m3u8",
     "category": "La Paz",
-    "number": 42
+    "number": 43
   },
   {
     "id": "rtp",
@@ -385,7 +394,7 @@
     "type": "HLS",
     "url": "https://rtp.noxun.net/hls720/stream3.m3u8",
     "category": "La Paz",
-    "number": 43
+    "number": 44
   },
   {
     "id": "siglo-xxi",
@@ -394,7 +403,7 @@
     "type": "HLS",
     "url": "http://190.181.61.93:8000/play/a00b/index.m3u8",
     "category": "La Paz",
-    "number": 44
+    "number": 45
   },
   {
     "id": "tele-6",
@@ -403,7 +412,7 @@
     "type": "HLS",
     "url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8",
     "category": "La Paz",
-    "number": 45
+    "number": 46
   },
   {
     "id": "tl-estrella",
@@ -412,7 +421,7 @@
     "type": "HLS",
     "url": "https://edge.enhdtv.com/teleestrella/index.m3u8",
     "category": "La Paz",
-    "number": 46
+    "number": 47
   },
   {
     "id": "tv-latina",
@@ -421,7 +430,7 @@
     "type": "HLS",
     "url": "https://castv10.plugstreaming.com:19360/redtv/redtv.m3u8",
     "category": "Santa Cruz",
-    "number": 47
+    "number": 48
   },
   {
     "id": "tv-off",
@@ -430,7 +439,7 @@
     "type": "HLS",
     "url": "https://edge.enhdtv.com/tvoff/index.m3u8",
     "category": "La Paz",
-    "number": 48
+    "number": 49
   },
   {
     "id": "tv-show",
@@ -439,7 +448,7 @@
     "type": "HLS",
     "url": "http://tv.istbolivia.com:1935/tvshow/tvshow/playlist.m3u8",
     "category": "Oruro",
-    "number": 49
+    "number": 50
   },
   {
     "id": "tvu-pando",
@@ -448,7 +457,7 @@
     "type": "HLS",
     "url": "http://190.181.61.93:8000/play/a006/index.m3u8",
     "category": "Pando",
-    "number": 50
+    "number": 51
   },
   {
     "id": "tvu-sucre",
@@ -457,7 +466,7 @@
     "type": "HLS",
     "url": "http://190.181.61.93:8000/play/a008/index.m3u8",
     "category": "Sucre",
-    "number": 51
+    "number": 52
   },
   {
     "id": "tvu-internacional",
@@ -466,7 +475,7 @@
     "type": "HLS",
     "url": "https://edge.enhdtv.com/8026/index.m3u8",
     "category": "La Paz",
-    "number": 52
+    "number": 53
   },
   {
     "id": "tvu-umsa",
@@ -475,7 +484,7 @@
     "type": "HLS",
     "url": "https://edge.enhdtv.com/8190/index.m3u8",
     "category": "La Paz",
-    "number": 53
+    "number": 54
   },
   {
     "id": "unifranz",
@@ -484,7 +493,7 @@
     "type": "HLS",
     "url": "https://edge.enhdtv.com/8192/index.m3u8",
     "category": "La Paz",
-    "number": 54
+    "number": 55
   },
   {
     "id" : "unitel-tv",
@@ -493,7 +502,7 @@
     "type": "HLS",
     "url": "https://edge.enhdtv.com/global/index.m3u8",
     "category": "La Paz",
-    "number": 55
+    "number": 56
   },
   {
     "id" : "upea-tv",
@@ -502,7 +511,7 @@
     "type": "HLS",
     "url": "https://tvstream.upea.bo/hls/oSs0jSWumTFIIVY97559.m3u8",
     "category": "La Paz",
-    "number": 56
+    "number": 57
   },
   {
     "id" : "vost-tv",
@@ -511,7 +520,7 @@
     "type": "HLS",
     "url": "https://edge.enhdtv.com/vostv/index.m3u8",
     "category": "La Paz",
-    "number": 57
+    "number": 58
   },
   {
     "id" : "vtv",
@@ -520,7 +529,7 @@
     "type": "HLS",
     "url": "http://190.181.61.93:8000/play/a00f/index.m3u8",
     "category": "La Paz",
-    "number": 58
+    "number": 59
   },
   {
     "id" : "zuraca",
@@ -529,6 +538,6 @@
     "type": "HLS",
     "url": "https://tv3.bitstreaming.net:3680/live/zuracatvlive.m3u8",
     "category": "La Paz",
-    "number": 59
+    "number": 60
   }
 ]
