@@ -390,7 +390,7 @@
   {
     "id": "rtp",
     "name": "RTP",
-    "logo": "https://i.postimg.cc/90MVPsZt/rtps2k.jpg"",
+    "logo": "https://i.postimg.cc/90MVPsZt/rtps2k.jpg",
     "type": "HLS",
     "url": "https://rtp.noxun.net/hls720/stream3.m3u8",
     "category": "La Paz",
