@@ -76,7 +76,7 @@
     "name": "Bolivision TV",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/7/75/Bolivisi%C3%B3n2025.png",
     "type": "HLS",
-    "url": "http://190.181.61.93:8000/play/a00j/index.m3u8",
+    "url": "https://d135ohnuotzzyo.cloudfront.net/_token/v1.1798133589.ELCNM_VRXmnooKcK9t9d1QTOWctKrb4v84-QLveHKr4/index.m3u8",
     "category": "La Paz",
     "number": 9
   },
