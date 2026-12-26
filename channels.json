@@ -76,7 +76,7 @@
     "name": "Bolivision TV",
     "logo": "https://redbolivision.tv.bo/favicons/bolivision/apple-touch-icon.png",
     "type": "HLS",
-    "url": "https://d135ohnuotzzyo.cloudfront.net/_token/v1.1798133589.ELCNM_VRXmnooKcK9t9d1QTOWctKrb4v84-QLveHKr4/index.m3u8",
+    "url": "http://190.181.61.93:8000/play/a00j/index.m3u8",
     "category": "La Paz",
     "number": 9
   },
@@ -505,7 +505,7 @@
     "number": 56
   },
   {
-    "id" : "unitel-tv",
+    "id": "unitel-tv",
     "name": "Unitel TV LP",
     "logo": "https://integraciones.unitel.bo/v25/resources/unitel/images/png/logo-unitel-2026.png",
     "type": "HLS",
@@ -514,7 +514,7 @@
     "number": 57
   },
   {
-    "id" : "upea-tv",
+    "id": "upea-tv",
     "name": "UPEA TV",
     "logo": "https://tvadmin.upea.bo/storage/imagenes_institucion/imagen_institucion_66cd025754fcb.png",
     "type": "HLS",
@@ -523,7 +523,7 @@
     "number": 58
   },
   {
-    "id" : "univalle-tv",
+    "id": "univalle-tv",
     "name": "Univalle TV",
     "logo": "https://i.imgur.com/qgrWDIs.png",
     "type": "HLS",
@@ -532,7 +532,7 @@
     "number": 59
   },
   {
-    "id" : "vost-tv",
+    "id": "vost-tv",
     "name": "Vos TV",
     "logo": "https://i.imgur.com/Cm1Xjeq.png",
     "type": "HLS",
@@ -541,7 +541,7 @@
     "number": 60
   },
   {
-    "id" : "vtv",
+    "id": "vtv",
     "name": "VTV Canal 17",
     "logo": "https://i.imgur.com/TUhFzql.png",
     "type": "HLS",
@@ -550,7 +550,7 @@
     "number": 61
   },
   {
-    "id" : "zuraca",
+    "id": "zuraca",
     "name": "Zuraca TV",
     "logo": "https://i.imgur.com/NsNytWD.jpeg",
     "type": "HLS",
